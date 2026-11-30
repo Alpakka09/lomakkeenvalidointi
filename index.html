@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lomake</title>
+</head>
+<body>
+    <h2>Rekisteröitymislomake</h2>
+    
+    <h4>Siirry kentästä toiseen tab-näppäimellä</h4>
+
+    <form id="rekisterointilomake">
+        <label for="tiedot">Käyttäjä ID: </label>
+        <input type="text" id="kayttajaid" name="id"><br>
+        
+        <label for="salasana">Salasana: </label>
+        <input type="password" id="Salasana" name="salaasana"><br>
+
+        <label for="nimi">Nimi: </label>
+        <input type="text" id="name" name="niimi"><br>
+
+        <label for="osoite">Osoite: </label>
+        <input type="text" id="OSOITE" name="ossoite"><br>
+
+        <label for="kotoisin">Maa: </label>
+        <select id="maa"><br>
+            <option>(Valitse maa)</option>
+            <option value="maat">Suomi</option>
+            <option value="maat">Ruotsi</option>
+            <option value="maat">Norja</option>
+            <option value="maat">Viro</option>
+            <option value="maat">Venäjä</option>
+            <option value="maat">Kiina</option>
+            <option value="maat">Japani</option>
+            <option value="maat">Yhdysvallat</option>
+            <option value="maat">Espanja</option>
+            <option value="maat">Thaimaa</option>
+        </select><br>
+
+        <label for="postinumero">Postinumero: </label>
+        <input type="text" id="numero"><br>
+
+        <label for="sposti">Sähköposti: </label>
+        <input type="text" id="sahkoposti" name="sähköposti"><br>
+
+        <label for="spuoli">Sukupuoli: </label>
+        <input type="radio" id="MIES" name="sukupuoli" value="mies">
+        <label for="MIES">Mies</label>
+
+        <input type="radio" id="NAINEN" name="sukupuoli" value="nainen">
+        <label for="NAINEN">Nainen</label><br>
+
+        <label for="aidinkieli">Kieli: </label>
+        <input type="checkbox" id="suomi" name="suomi" value="SUOMI">
+        <label for="suomi">Suomi</label>
+
+        <input type="checkbox" id="muukieli" name="muukieli" value="muu">
+        <label for="muukieli">Muu kuin suomi</label><br>
+
+        <label for="lisatiedot">Lisätietoja: </label>
+        <textarea></textarea>
+    </form>
+    <input type="submit" value="Lähetä">
+    <script src="main.js"></script>
+</body>
+</html>
