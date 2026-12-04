@@ -71,7 +71,7 @@ lomake.addEventListener("submit", function(event) {
     }
 
     if (maa === "") {
-        maaVirhe.textContent = "Valitse maa listasta!s";
+        maaVirhe.textContent = "Valitse maa listasta!";
     } else {
         maaVirhe.textContent  = "";
     }
