@@ -17,7 +17,7 @@
         <span id="kayttajaidvirhe" class="virhe"></span>
         <br>
 
-        <label for="salasana">Salasana: </label>
+        <label for="Salasana">Salasana: </label>
         <input type="password" id="Salasana" name="salaasana">
         <span id="SalasanaVirhe" class="virhe"></span>
         <br>
@@ -33,44 +33,56 @@
         <br>
 
         <label for="kotoisin">Maa: </label>
-        <select id="maa"><br>
-            <option>(Valitse maa)</option>
-            <option value="maat">Suomi</option>
-            <option value="maat">Ruotsi</option>
-            <option value="maat">Norja</option>
-            <option value="maat">Viro</option>
-            <option value="maat">Venäjä</option>
-            <option value="maat">Kiina</option>
-            <option value="maat">Japani</option>
-            <option value="maat">Yhdysvallat</option>
-            <option value="maat">Espanja</option>
-            <option value="maat">Thaimaa</option>
-        </select><br>
+        <select id="maa" name="maa">
+            <option value="">(Valitse maa)</option>
+            <option value="Suomi">Suomi</option>
+            <option value="Ruotsi">Ruotsi</option>
+            <option value="Norja">Norja</option>
+            <option value="Viro">Viro</option>
+            <option value="Venäjä">Venäjä</option>
+            <option value="Kiina">Kiina</option>
+            <option value="Japani">Japani</option>
+            <option value="Yhdysvallat">Yhdysvallat</option>
+            <option value="Espanja">Espanja</option>
+            <option value="Thaimaa">Thaimaa</option>
+        </select>
+        <span id="maaVirhe" class="virhe"></span>
+        <br>
+
 
         <label for="postinumero">Postinumero: </label>
-        <input type="text" id="numero"><br>
+        <input type="text" id="numero">
+        <span id="numeroVirhe" class="virhe"></span>
+        <br>
 
         <label for="sposti">Sähköposti: </label>
-        <input type="text" id="sahkoposti" name="sähköposti"><br>
+        <input type="text" id="sahkoposti" name="sähköposti">
+        <span id="sahkopostiVirhe" class="virhe"></span>
+        <br>
 
         <label for="spuoli">Sukupuoli: </label>
         <input type="radio" id="MIES" name="sukupuoli" value="mies">
         <label for="MIES">Mies</label>
 
         <input type="radio" id="NAINEN" name="sukupuoli" value="nainen">
-        <label for="NAINEN">Nainen</label><br>
+        <label for="NAINEN">Nainen</label>
+        <span id="sukupuoliVirhe" class="virhe"></span>
+        <br>
 
         <label for="aidinkieli">Kieli: </label>
-        <input type="checkbox" id="suomi" name="suomi" value="SUOMI">
+        <input type="checkbox" id="kielisuomi" name="suomi" value="SUOMI">
         <label for="suomi">Suomi</label>
 
-        <input type="checkbox" id="muukieli" name="muukieli" value="muu">
-        <label for="muukieli">Muu kuin suomi</label><br>
+        <input type="checkbox" id="kielimuu" name="muukieli" value="muu">
+        <label for="muukieli">Muu kuin suomi</label>
+        <span id="kieliVirhe" class="virhe"></span>
+        <br>
 
         <label for="lisatiedot">Lisätietoja: </label>
-        <textarea></textarea>
+        <textarea id="lisatiedot" name="lisatiedot"></textarea>
+
+        <input type="submit" value="Lähetä">
     </form>
-    <input type="submit" value="Lähetä">
-    <script src="main.js"></script>
+<script src="main.js"></script>
 </body>
 </html>
